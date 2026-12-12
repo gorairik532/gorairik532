@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile.jpg" width="170" alt="Rik Gorai"/>
+<img src="./profile.jpg.jpeg" width="170" alt="Rik Gorai"/>
 
 # 𝙍𝙄𝙆 𝙂𝙊𝙍𝘼𝙄
 
