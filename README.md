@@ -63,3 +63,13 @@
 **Keep Learning | Keep Building | Keep Growing 🚀**
 
 </div>
+
+---
+
+## 🌐 My Personal Portfolio
+
+✨ Explore my personal portfolio website to learn more about me, my skills, and my coding journey.
+
+🚀 **[Visit My Portfolio](https://gorairik532.github.io/)**
+
+---
