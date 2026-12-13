@@ -90,6 +90,17 @@ My personal developer portfolio built using HTML, CSS and JavaScript.
 
 💻 [View Source Code](https://github.com/gorairik532/gorairik532.github.io)
 
+
+### 🧮 Modern Calculator
+
+A modern responsive calculator built using HTML, CSS and JavaScript.
+
+🌐 [Live Demo](https://gorairik532.github.io/modern-calculator/)
+
+💻 [View Source Code](https://github.com/gorairik532/modern-calculator)
+
+---
+
 ### 💻 More Projects Coming Soon
 Currently learning and building new projects.
 
