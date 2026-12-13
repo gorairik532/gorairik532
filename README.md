@@ -91,10 +91,17 @@
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gorairik532&show_icons=true&theme=tokyonight)
+### 🌐 Personal Portfolio Website
+My personal developer portfolio built using HTML, CSS and JavaScript.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gorairik532&layout=compact&theme=tokyonight)
+🔗 [Visit Website](https://gorairik532.github.io/)
+
+💻 [View Source Code](https://github.com/gorairik532/gorairik532.github.io)
+
+### 💻 More Projects Coming Soon
+Currently learning and building new projects.
 
 ---
+
