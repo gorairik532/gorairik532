@@ -54,15 +54,6 @@
 - 💼 LinkedIn: <!-- Add your LinkedIn URL here later -->
 - 💻 GitHub: [gorairik532](https://github.com/gorairik532)
 
----
-
-<div align="center">
-
-### ✨ Thanks for visiting my profile!
-
-**Keep Learning | Keep Building | Keep Growing 🚀**
-
-</div>
 
 ---
 
@@ -74,7 +65,6 @@
 
 ---
 
----
 
 ## 💻 Tech Stack
 
@@ -104,4 +94,12 @@ My personal developer portfolio built using HTML, CSS and JavaScript.
 Currently learning and building new projects.
 
 ---
+---
 
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Growing 🚀**
+
+</div>
